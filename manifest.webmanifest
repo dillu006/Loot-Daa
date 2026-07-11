@@ -1,0 +1,18 @@
+{
+  "name": "LOOT \u2014 Live Genuine Deal Finder",
+  "short_name": "LOOT",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#080a0f",
+  "theme_color": "#080a0f",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ],
+  "scope": "/",
+  "description": "Independent live deal discovery with direct merchant links."
+}
